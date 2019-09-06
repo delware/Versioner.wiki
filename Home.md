@@ -1,4 +1,3 @@
-#Welcome to the Versioner wiki!
 This is work in progress. I want to describe the configuration problems we are having with the open source projects with Pharo, and what solutions we should follow. This wiki should be open for discussion. When most of the discussion is done, this should be moved to a more general place.
 
 ## Different strategies
