@@ -7,7 +7,14 @@ There a different strategies in versioning. I do not want to advocate that certa
 To make the problems that can occur concrete, I would like to introduce a few examples. These examples consist of concrete scenario's. I do not want to put people on these scenario's as I would like to illustrate the principles behind it.
 
 ### Seaside developer
-The first user I would like to introduce is a Seaside developer. This developer uses Seaside for his business. He develops in Pharo and deploys on Gemstone. His strategy is to maintain the latest version, and allow others to back port bug fixes in old versions when needed. ...
+The first user I would like to introduce is a Seaside developer. This developer uses Seaside for his business. He develops in Pharo and deploys on Gemstone. His strategy is to maintain the latest version, and allow others to back port bug fixes in old versions when needed. Because of this he follows the following strategy:
+- He regularly set's a fixed label (i.e. 3.3.1) that mark a version.
+- For bug fixes the last index is increased.
+- For features the second index is increased.
+- For major changes, that include interface changes the first index is increased.
+- He also sets "symbolic" labels like 3.3.x. This symbolic label is moved when bug fixes are made, but is not moved when features are added. So 3.3.x points to the latest 3.3. version.
+
+This mixed strategy is quite flexible. 
 
 ### Reproducibility vs latest version
 First I would like to address the importance to be able to reproduce a certain problem. 
