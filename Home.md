@@ -6,8 +6,17 @@ There a different strategies in versioning. I do not want to advocate that certa
 ## Examples
 To make the problems that can occur concrete, I would like to introduce a few examples. These examples consist of concrete scenario's. I do not want to put people on these scenario's as I would like to illustrate the principles behind it.
 
-### Seaside developer
-The first user I would like to introduce is a Seaside developer. This developer uses Seaside for his business. He develops in Pharo and deploys on Gemstone. His strategy is to maintain the latest version, and allow others to back port bug fixes in old versions when needed. Because of this he follows the following strategy:
+### Seaside developer A
+The first user I would like to introduce is a Seaside developer. This developer uses Seaside in production for his business. His main product is based on Seaside, so stability and reliability are much more important to him than new features. If he releases a version with a bug, this has impact on hundreds of users.
+
+He develops in Pharo and deploys on Gemstone. Since his business depends on Seaside, he needs bugs in Seaside fixed and sometimes also new features. Most bugs he fixes himself and also most features he develops himself, often together with someone in the community.
+
+### Magritte developer B
+
+
+## Different Strategies
+### Seaside developer A
+The strategy of our Seaside developer is to maintain the latest version, and allow others to back port bug fixes in old versions when needed. Because of this he follows the following strategy:
 - He regularly set's a fixed label (i.e. 3.3.1) that mark a version.
 - For bug fixes the last index is increased.
 - For features the second index is increased.
